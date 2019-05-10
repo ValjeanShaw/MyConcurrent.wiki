@@ -1,7 +1,3 @@
-# Java并发编程
-![GitHub top language](https://img.shields.io/github/languages/top/ValjeanShaw/MyConcurrent.svg)
-![](https://img.shields.io/badge/Knowledge-concurrent-green.svg)
-
 
 ## 内容简介
 
